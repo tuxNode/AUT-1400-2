@@ -6,14 +6,15 @@ set(CMAKE_CXX_STANDARD 20)
 # 1. 寻找 GTest (系统已安装)
 find_package(GTest REQUIRED)
 
+find_package(FTXUI REQUIRED)
 # 2. 引入 FetchContent 并下载 ftxui
-include(FetchContent)
-FetchContent_Declare(
-  ftxui
-  GIT_REPOSITORY https://github.com/ArthurSonzogni/FTXUI
-  GIT_TAG main
-)
-FetchContent_MakeAvailable(ftxui)
+# include(FetchContent)
+# FetchContent_Declare(
+#   ftxui
+#   GIT_REPOSITORY https://github.com/ArthurSonzogni/FTXUI
+#   GIT_TAG main
+# )
+# FetchContent_MakeAvailable(ftxui)
 
 # 3. 包含头文件目录
 include_directories(include/)
