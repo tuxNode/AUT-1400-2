@@ -4,7 +4,21 @@
 ## Dependences
 
 ```bash
-sudo apt install libftxui-dev libgtest-dev
+sudo apt install libftxui-dev libgtest-dev libgmock-dev
+```
+
+The project uses [xmake](https://xmake.io) as its build system. Install it with:
+
+```bash
+curl -fsSL https://xmake.io/shget.text | bash
+```
+
+## Build
+
+```bash
+xmake          # build
+xmake run      # build and run
+xmake f -m debug -y && xmake   # debug build
 ```
 
 ## Outline
